@@ -1,6 +1,6 @@
 # EntityLogger
 
-<video src="https://github.com/user-attachments/assets/c1a3bee5-00e0-478d-b48b-7293e79018e3"></video>
+[![Minecraft cheat EntityLogger](https://img.youtube.com/vi/S1MfiZt4mfw/maxresdefault.jpg)](https://youtu.be/S1MfiZt4mfw)
 
 # What is it?
 
